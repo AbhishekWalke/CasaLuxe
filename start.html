@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup | CASALUXE</title>
+    
+    <!-- Import Open Sans font -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Cormorant Garamond font */
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #333;
+        }
+
+        .login-container{
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 40px;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .login-container h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 400;
+            color: #666;
+            font-family: "Cormorant Garamond", serif;
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 400;
+            font-size: 20px;
+            color: #888;
+            font-family: "Cormorant Garamond", serif;
+        }
+
+        /* Google Sign-In Button */
+        .google-btn{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 12px;
+            background-color: white;
+            color: #444;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .google-btn img {
+            width: 20px;
+            height: 20px;
+        }
+
+        .google-btn:hover {
+            background-color: #f2f2f2;
+        }
+
+        .or{
+            text-align: center;
+            margin: 20px 0;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .login-container label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .login-container form button {
+            display: block;
+            width: auto;
+            margin: 20px auto 0;
+            padding: 12px 30px;
+            background-color: burlywood;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .login-container form button:hover {
+            background-color: #e09e00;
+        }
+
+        .login-container p {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .login-container p a {
+            color: burlywood
+        }
+
+        .login-container p a:hover {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h1>Let's Get Started</h1>
+        <h2>A designer space you'll love, at a price you'll love even more!</h2>
+
+        <button class="google-btn">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Google logo">
+            SIGN UP WITH GOOGLE
+        </button>
+
+        <p class="or">Or</p>
+
+        <form action="#" method="post" id="signup-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">CONTINUE</button>
+        </form>
+        <p>By signing up, you agree to our <a href="#">Terms and Conditions</a></p>
+        <p>Already a member? <a href="#">Log In Here</a></p>
+        <p>Are you a designer? <a href="#">Sign Up Here</a></p>
+    </div>
+</body>
+</html>
